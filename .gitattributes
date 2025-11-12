@@ -1,0 +1,31 @@
+# Enforce LF line endings for all text files
+* text=auto eol=lf
+
+# Mark specific file types as text
+*.js     text
+*.ts     text
+*.tsx    text
+*.json   text
+*.css    text
+*.scss   text
+*.html   text
+*.md     text
+*.yml    text
+*.yaml   text
+
+# Images and binaries should be untouched
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.svg    binary
+*.ico    binary
+*.pdf    binary
+
+# VSCode/IDE configs
+*.code-workspace text
+.vscode/*        text
+
+# OS/Editor-specific
+*.bat text eol=crlf
+*.sh  text eol=lf
